@@ -1,0 +1,6 @@
+{
+  "name": "The Population Clock",
+  "description": "Real-time global population counter, 3D Earth visualizer, demographic analytics, and live ISS orbital telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
