@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
+base: '/Population-Cook-/',
 export default defineConfig(() => {
   return {
     plugins: [
